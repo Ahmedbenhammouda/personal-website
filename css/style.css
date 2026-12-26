@@ -1,0 +1,133 @@
+/* Whole page: black background, light text */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f6f7f9;
+  color: #1f2933;
+}
+
+/* Top of the page */
+header {
+  text-align: center;
+  padding: 20px;
+  border-bottom: 3px solid #2f6690;
+}
+
+/* Menu: links side by side, going to a new line on small screens */
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+a {
+  color: #1f2933;
+}
+
+nav a {
+  text-decoration: none;
+}
+
+/* Underline the link of the current page, and the hovered one */
+nav a[aria-current], nav a:hover {
+  border-bottom: 2px solid #2f6690;
+}
+
+h1, h2 {
+  color: #1f3a5f;
+}
+
+/* Content is centered */
+main, footer {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+
+article, fieldset {
+  border: 1px solid #d5dbe3;
+  padding: 15px;
+  margin: 0 0 20px 0;
+}
+
+/* Boxes for the missing information */
+.todo {
+  border: 2px dashed #2f6690;
+  padding: 10px;
+}
+
+label {
+  display: block;
+  margin: 8px 0;
+}
+
+/* Text fields fill the width (radio buttons are not included) */
+input[type="text"], input[type="email"], textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px;
+}
+
+button {
+  background-color: #2f6690;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+}
+
+header {
+  background-color: white;
+}
+
+article {
+  background-color: white;
+  border-radius: 6px;
+}
+
+/* Footer: a thin line with three links */
+footer {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  border-top: 1px solid #d5dbe3;
+  margin-top: 40px;
+}
+
+.lead {
+  font-size: 1.5rem;
+}
+
+/* Colorful look with the Space Grotesk font (files in the fonts folder) */
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("../fonts/space-grotesk-latin-400-normal.woff2");
+}
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("../fonts/space-grotesk-latin-700-normal.woff2");
+  font-weight: bold;
+}
+
+body { font-family: "Space Grotesk", sans-serif; background-color: #fbf8ff; color: #221b3a; }
+header { background-color: #3d2c8d; border-bottom: 8px solid #ff6b57; }
+header h1 { color: white; font-size: 3rem; }
+nav a { color: white; }
+nav a[aria-current], nav a:hover { border-bottom: 3px solid #ffd23f; }
+h2 { color: #3d2c8d; }
+a { color: #3d2c8d; }
+header nav a { color: white; }
+article { border: none; border-left: 8px solid #ff6b57; }
+article:nth-of-type(3n+2) { border-left-color: #0fa3a3; }
+article:nth-of-type(3n) { border-left-color: #ffb400; }
+.lead { background-color: #ffd23f; padding: 20px; border-radius: 8px; font-weight: bold; }
+.todo { border-color: #0fa3a3; }
+button { background-color: #3d2c8d; }
+footer { border-top: 4px solid #0fa3a3; }
